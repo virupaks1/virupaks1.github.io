@@ -1,11 +1,11 @@
-# Engineering portfolio — Tendulkar Virupakshi
+# Tendulkar Virupakshi | Engineering portfolio
 
-A responsive public portfolio focused on chemical and energy engineering, electrochemistry, hydrogen technologies and scientific computing.
+My public portfolio covers hydrogen, electrochemical engineering, life cycle assessment and scientific computing.
 
-**Website:** https://virupaks1.github.io/
+Website: https://virupaks1.github.io/
 
-The interactive HFR/ASR calculator uses arbitrary educational inputs only. There are no experimental datasets or proprietary materials in this repository. The website and demo were created with AI assistance.
+The HFR and ASR calculator uses illustrative values only. This repository does not contain experimental data or proprietary materials. The website and calculator were developed with AI assistance.
 
 ## Run locally
 
-Open `index.html` in a modern browser. No installation or external dependencies are required.
+Open `index.html` in a browser. No installation is required. Optional visit statistics require consent and a network connection.
